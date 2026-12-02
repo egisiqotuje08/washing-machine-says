@@ -4,11 +4,13 @@
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Final text after pre-judge gate (GLM-5.3-flash, 15W-1L vs 8 references):
-// lint + filter-coins root the startup beats in the drum; "diluted" lands
-// as both the investor twist and a water pun.
+// Submit ke-2 (front-tier rebuild, builder GPT-6 Astra): unbalanced-load
+// physics — the cabinet walking is a gag only a washing machine can own;
+// the sneaker's credit grab is the last-beat turn. Playoff lapis-1
+// GLM-5.3-flash: WR 0.750 (24W-8L), gate 4-0 vs Submit ke-1. Lapis-2
+// gemini-4-neon-xhigh: 4-0 vs Submit ke-1, 2-0 vs runner-up revisi.
 const ENTRY =
-  "You left the wash in my drum overnight. By 3am: pitch deck, on lint. By 6am: funding — the coins in my filter. Open up: you're the investor they diluted.";
+  "I spun 6 towels and one sneaker; they piled left, my cabinet walked 3 inches, and the sneaker took credit for moving the house.";
 
 function checkGate(text: string): void {
   const chars = [...text].length;
