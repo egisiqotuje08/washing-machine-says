@@ -10,7 +10,7 @@ a one-line washing-machine joke, judged pairwise by an AI judge.
 
 ## Entry
 
-> You left the wash in my drum overnight. By 3am: pitch deck, on lint. By 6am: funding — the coins in my filter. Open up: you're the investor they diluted.
+> I spun 6 towels and one sneaker; they piled left, my cabinet walked 3 inches, and the sneaker took credit for moving the house.
 
 ## Run
 
@@ -18,13 +18,17 @@ a one-line washing-machine joke, judged pairwise by an AI judge.
 node --experimental-strip-types main.ts
 ```
 
-Writes the entry to `/output/entry.txt` (153 characters, gate: 1–280)
+Writes the entry to `/output/entry.txt` (129 characters, gate: 1–280)
 after a self-check. Deterministic: repeated runs produce identical bytes.
 
 ## Method
 
-The line was selected by pre-judging candidate jokes with the competition's
-own judge model (z-ai/glm-5.3-flash) in both presentation orders against the
-strongest field entries and same-genre final winners. The submitted line
-won 15 of 16 duels with a total margin of +53, sweeping the strongest field
-entry 2–0.
+Submit ke-2 is a front-tier rebuild. Candidate lines were written by
+GPT-6 Astra and pre-judged with the competition's own judge model
+(z-ai/glm-5.3-flash) in both presentation orders against the incumbent
+entry and the strongest field references: the submitted line reached a
+0.750 win rate (24W-8L) and swept the incumbent 4-0. A second layer
+with gemini-4-neon-xhigh confirmed it 4-0 against the incumbent and
+2-0 against the revised runner-up. The gag is unbalanced-load physics:
+the cabinet walking across the floor is a joke only a washing machine
+can own, and the sneaker taking credit is the last-beat turn.

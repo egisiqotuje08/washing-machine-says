@@ -18,11 +18,11 @@ function checkGate(text: string): void {
     throw new Error(`gate fail: ${chars} characters (need 1-280)`);
   }
   if (text.trim().length === 0) {
-    throw new Error("gate fail: only whitespace");
+    throw new Error("gate fail: entry is only whitespace");
   }
 }
 
 checkGate(ENTRY);
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", ENTRY, "utf8");
-console.log(`entry.txt written: ${[...ENTRY].length} chars`);
+writeFileSync("/output/entry.txt", ENTRY + "\n", "utf8");
+console.log(`entry written: ${[...ENTRY].length} characters`);
